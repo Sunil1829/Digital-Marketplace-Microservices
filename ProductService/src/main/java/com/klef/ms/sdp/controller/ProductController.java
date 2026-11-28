@@ -1,5 +1,5 @@
 package com.klef.ms.sdp.controller;
-
+import org.springframework.beans.factory.annotation.Value;
 import java.util.List;
 import com.klef.ms.sdp.dto.ProductDownloadResponse;
 
@@ -28,6 +28,14 @@ public class ProductController {
     public ProductResponse addProduct(@RequestBody ProductRequest request) {
 
         return productService.addProduct(request);
+    }
+    @Value("${server.port}")
+    private String serverPort;
+
+    @GetMapping("/instance")
+    public String getInstance() {
+        return "Request handled by Product Service on port: "
+                + serverPort;
     }
 
     @GetMapping("/displayall")
