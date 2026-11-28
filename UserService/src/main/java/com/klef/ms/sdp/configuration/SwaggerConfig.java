@@ -49,8 +49,8 @@ public class SwaggerConfig
                         )
                         .contact(
                             new Contact()
-                                .name("Purna Sai")
-                                .email("purnasai123@gmail.com")
+                                .name("Sunil")
+                                .email("sunil41929@gmail.com")
                         )
                 );
     }
